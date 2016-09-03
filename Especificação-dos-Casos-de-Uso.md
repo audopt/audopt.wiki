@@ -25,7 +25,7 @@ O presente documento se encontra organizado, de forma em que primeiro se estabel
   Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
 
 ### 2.1.2 Fluxo de eventos
-##### 2.2.2.1 Fluxo principal
+#### 2.2.2.1 Fluxo principal
 
   a. O usuário clica em criar conta
 
@@ -97,7 +97,7 @@ Este caso de uso não possui condições prévias.
  Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
 
 ### 2.2.2 Fluxo de eventos
-##### 2.2.2.1 Fluxo principal
+#### 2.2.2.1 Fluxo principal
   
   a. O usuário clica em “cadastrar animal”
 
@@ -172,7 +172,7 @@ Este caso de uso não possui condições prévias.
 Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
 
 ### 2.3.2 Fluxo de eventos
-##### 2.3.2.1 Fluxo principal
+#### 2.3.2.1 Fluxo principal
 
   a. O usuário clica em “criar comentário”
 
@@ -243,7 +243,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
 Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
 
 ### 2.4.2 Fluxo de eventos
-##### 2.4.2.1 Fluxo principal
+#### 2.4.2.1 Fluxo principal
 
   a. O usuário clica em “criar publicação”
 
@@ -312,7 +312,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
 Este caso de uso é responsável por demonstrar o interesse por parte do usuário em um animal específico.
 
 ### 2.5.2 Fluxo de eventos
-##### 2.5.2.1 Fluxo principal
+#### 2.5.2.1 Fluxo principal
 
   a. O usuário procura a  publicação com o animal desejado [FE01] 
 
@@ -354,7 +354,7 @@ Este caso de uso não possui regras de negócio.
 Este caso de uso é responsável pela possibilidade de marcar um animal em uma publicação como já adotado.
 
 ### 2.6.2 Fluxo de eventos
-##### 2.6.2.1 Fluxo principal
+#### 2.6.2.1 Fluxo principal
 
   a. O usuário procura a  publicação com o animal a ser marcado [FE01]
 
@@ -393,8 +393,8 @@ Este caso de uso não possui regras de negócio.
 
 Este caso de uso é destinado ao usuário que deseja pesquisar um animal específico.
 
-### 2.4 Manter publicação
-#### 2.4.1 Breve descrição
+### 2.7.2 Fluxo de eventos
+#### 2.7.2.1 Fluxo principal
 
   a. O usuário clica no campo de pesquisa
 
@@ -429,8 +429,8 @@ Este caso de uso é destinado ao usuário que deseja pesquisar um animal especí
 
 Este caso de uso é destinado ao usuário que deseja mandar uma mensagem a outro usuário com o objetivo de coletar maiores informações sobre um animal que este tem interesse.
 
-### 2.6.2 Fluxo de eventos
-##### 2.6.2.1 Fluxo principal
+### 2.8.2 Fluxo de eventos
+#### 2.8.2.1 Fluxo principal
 
   a. O usuário clica no perfil do usuário que deseja mandar uma mensagem
 
@@ -470,8 +470,8 @@ Este caso de uso é destinado ao usuário que deseja mandar uma mensagem a outro
 
 Este caso de uso é destinado ao usuário que deseja entrar na aplicação e usufruir de suas funcionalidades.
 
-### 2.6.2 Fluxo de eventos
-##### 2.6.2.1 Fluxo principal
+### 2.9.2 Fluxo de eventos
+#### 2.9.2.1 Fluxo principal
 
   a. O usuário insere o endereço eletrônico da aplicação
 
@@ -519,8 +519,8 @@ Este caso de uso não possui condições prévias.
 
 	 Este caso de uso é destinado ao usuário que deseja denunciar outro usuário da aplicação por motivos relacionados a maus tratos de animais.
 
-### 2.6.2 Fluxo de eventos
-##### 2.6.2.1 Fluxo principal
+### 2.10.2 Fluxo de eventos
+#### 2.10.2.1 Fluxo principal
 
   a. O usuário clica no perfil do usuário que deseja denunciar
 
