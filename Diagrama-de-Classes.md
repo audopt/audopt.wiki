@@ -2,4 +2,4 @@
 
 ## Versão 1.0
 
-![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/diagrama-uc.png)
+![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/diagrama-classes.png)
