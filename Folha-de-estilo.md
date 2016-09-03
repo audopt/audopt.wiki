@@ -2,14 +2,14 @@
 
 Neste documento serão apresentadas as recomendações de escrita de código para o projeto __Audopt__ sobre os seguintes tópicos:
 
-* [1. Estilo de código](#1-coding-style)
-* [2. Comentários](#2-comments)
-* [3. Nomes](#3-naming)
-* [4. Coleções](#4-collections)
+* [1. Estilo de código](#1-estilo-de-código)
+* [2. Comentários](#2-comentários)
+* [3. Nomes](#3-nomes)
+* [4. Coleções](#4-coleções)
 * _[5. Strings](#5-strings)_
 * _[6. Hashes](#6-hashes)_
-* [7. Argumentos e variáveis](#7-keyword-arguments-and-variables)
-* [8. Referências](#8-references)
+* [7. Argumentos e variáveis](#7-argumentos-e-variáveis)
+* [8. Referências](#8-referências)
 
 ## 1. Estilo de código
 * Usar dois espaços de indentação
