@@ -35,7 +35,7 @@ O presente documento se encontra organizado, de forma em que primeiro se estabel
 
   d. O caso de uso é encerrado
 
-##### 2.1.2.2 Fluxo alternativos
+#### 2.1.2.2 Fluxo alternativos
   1. [FA01] Editar informações do usuário
 
     a. O usuário clica em “Editar meu perfil”
@@ -64,7 +64,7 @@ O presente documento se encontra organizado, de forma em que primeiro se estabel
  
     d. O caso de uso é encerrado
 
-##### 2.1.2.3 Fluxo de exceção
+#### 2.1.2.3 Fluxo de exceção
 
   1. [FE01] O usuário insere informações inválidas no formulário
 
@@ -107,7 +107,7 @@ Este caso de uso não possui condições prévias.
 
   d. O caso de uso é encerrado
 
-##### 2.2.2.2 Fluxo alternativos
+#### 2.2.2.2 Fluxo alternativos
 
   1. [FA01] Editar informações do animal
 
@@ -137,7 +137,7 @@ Este caso de uso não possui condições prévias.
  
     d. O caso de uso é encerrado
 
-##### 2.2.2.3 Fluxo de exceção
+#### 2.2.2.3 Fluxo de exceção
 
   1. O usuário insere informações inválidas no formulário de cadastro
 
@@ -182,7 +182,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
 
   d. O caso de uso é encerrado
 
-##### 2.3.2.2 Fluxo alternativos
+#### 2.3.2.2 Fluxo alternativos
 
   1. [FA01] Editar comentário
 
@@ -214,7 +214,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
  
     d. O caso de uso é encerrado
 
-##### 2.3.2.3 Fluxo de exceção
+#### 2.3.2.3 Fluxo de exceção
 
   1. O usuário insere informações inválidas no formulário de cadastro
 
@@ -253,7 +253,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
 
   d. O caso de uso é encerrado
 
-##### 2.4.2.2 Fluxo alternativos
+#### 2.4.2.2 Fluxo alternativos
   
 1. [FA01] Editar publicação
 
@@ -283,7 +283,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
  
     d. O caso de uso é encerrado
 
-##### 2.4.2.3 Fluxo de exceção
+#### 2.4.2.3 Fluxo de exceção
 
   1. O usuário insere informações inválidas no formulário de cadastro
 
@@ -322,11 +322,11 @@ Este caso de uso é responsável por demonstrar o interesse por parte do usuári
 
   d. O caso de uso é encerrado
 
-##### 2.5.2.2 Fluxo alternativos
+#### 2.5.2.2 Fluxo alternativos
 
   Este caso de uso não possui fluxos alternativos.
 
-##### 2.5.2.3 Fluxo de exceção
+#### 2.5.2.3 Fluxo de exceção
 
   1. [FE01] Publicação não encontrada
 
@@ -362,11 +362,11 @@ Este caso de uso é responsável pela possibilidade de marcar um animal em uma p
 
   c. O caso de uso é encerrado
 
-##### 2.6.2.2 Fluxo alternativos
+#### 2.6.2.2 Fluxo alternativos
   
   Este caso de uso não possui fluxos alternativos.
 
-##### 2.6.2.3 Fluxo de exceção
+#### 2.6.2.3 Fluxo de exceção
 
   1. [FE01] Publicação não encontrada
 
@@ -404,10 +404,10 @@ Este caso de uso é destinado ao usuário que deseja pesquisar um animal especí
 
   d. O caso de uso é encerrado
 
-##### 2.7.2.2 Fluxo alternativos
+#### 2.7.2.2 Fluxo alternativos
   Este caso de uso não possui fluxos alternativos. 
 
-##### 2.7.2.3 Fluxo de exceção
+#### 2.7.2.3 Fluxo de exceção
 
   1. [FE01] Pesquisa não retorna nenhum resultado
 
@@ -442,11 +442,11 @@ Este caso de uso é destinado ao usuário que deseja mandar uma mensagem a outro
  
   e. O caso de uso é encerrado
 
-##### 2.8.2.2 Fluxo alternativos
+#### 2.8.2.2 Fluxo alternativos
 
   Este caso de uso não possui fluxos alternativos.
 
-##### 2.8.2.3 Fluxo de exceção
+#### 2.8.2.3 Fluxo de exceção
 
  Este caso de uso não possui fluxos de exceção.
 
@@ -483,7 +483,7 @@ Este caso de uso é destinado ao usuário que deseja entrar na aplicação e usu
 
   e. O caso de uso é encerrado
 
-##### 2.9.2.2 Fluxo alternativos
+#### 2.9.2.2 Fluxo alternativos
 
   1. [FA01] O usuário não possui cadastro no sistema
 
@@ -491,7 +491,7 @@ Este caso de uso é destinado ao usuário que deseja entrar na aplicação e usu
 
     b. O usuário é redirecionado para a página de cadastro
 
-##### 2.9.2.3 Fluxo de exceção
+#### 2.9.2.3 Fluxo de exceção
 
   1. [FE01] O usuário insere informações inválidas no formulário
 
@@ -528,11 +528,11 @@ Este caso de uso não possui condições prévias.
 
   c. O caso de uso é encerrado
 
-##### 2.10.2.2 Fluxo alternativos
+#### 2.10.2.2 Fluxo alternativos
 
  Este caso de uso não possui fluxos alternativos.
 
-##### 2.10.2.3 Fluxo de exceção
+#### 2.10.2.3 Fluxo de exceção
 
  Este caso de uso não possui fluxos de exceção.
 
