@@ -139,501 +139,411 @@ Este caso de uso não possui condições prévias.
 
 ##### 2.2.2.3 Fluxo de exceção
 
-  1. [FA01]
+  1. O usuário insere informações inválidas no formulário de cadastro
 
-    a.
+    a. O sistema retorna uma mensagem de erro
 
-    b.
+    b. O sistema retorna o usuário ao passo 2.2.2.1.b
+
 
 ### 2.2.3 Regras de negócio
 
 | Nome do campo | Formato| Obrigatoriedade | 
 | :--: | :------: | :-----: | 
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+| Nome | Texto com no máximo 200 caracteres | Sim |
+| Tipo | Texto com no máximo 80 caracteres | Sim |
+| Raça | Texto com no máximo 50 caracteres | Sim |
+| Vacinado | “Sim” ou “Não” | Sim |
+| Castrado | “Sim” ou “Não” | Sim |
+| Sexo | Texto com no máximo 1 caractere | Sim |
+| Tamanho | Texto com no máximo 20 caracteres | Sim |
 
 ### 2.2.4 Condições prévias
 
+* O usuário deve estar logado no sistema
+
 ### 2.2.5 Condições posterior
 
-*
+* O animal será cadastrado no sistema
 
 ### 2.3 Manter cometário
 #### 2.3.1 Breve descrição
 
-  a. 
+Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
 
-  b. 
+### 2.3.2 Fluxo de eventos
+##### 2.3.2.1 Fluxo principal
 
-  c. 
+  a. O usuário clica em “criar comentário”
 
-  d. 
+  b. O usuário insere as informações relativas ao comentário
+
+  c. O usuário clica em “salvar” [FE01]
+
+  d. O caso de uso é encerrado
 
 ##### 2.3.2.2 Fluxo alternativos
-  1. 
 
-    a. 
+  1. [FA01] Editar comentário
 
-    b. 
+    a. O usuário clica em “Editar comentário”
 
-    c. 
+    b. O usuário insere as informações necessárias
 
-    d. 
+    c. O usuário clica em “Salvar” [FE01]
 
-  2. [FA02] 
+    d. O caso de uso é encerrado
 
-    a. 
+  2. [FA02] Visualizar comentário
 
-    b. 
+    a. O usuário clica na publicação desejada
+
+    b. O usuário clica em “Ver comentários”
  
-    c.  
+    c. O usuário visualiza os comentários relativos à publicação
 
-  3. [FA03] 
+    d. O caso de uso é encerrado
 
-    a. 
+  3. [FA03] Excluir comentário
 
-    b. 
+    a. O usuário clica em “Excluir comentário”
 
-    c. 
+    b. O sistema pergunta se o usuário deseja realmente excluir o comentário
+
+    c. O comentário é deletado
  
-    d. 
+    d. O caso de uso é encerrado
 
 ##### 2.3.2.3 Fluxo de exceção
 
-  1. [FA01]
+  1. O usuário insere informações inválidas no formulário de cadastro
 
-    a.
+    a. O sistema retorna uma mensagem de erro
 
-    b.
+    b. O sistema retorna o usuário ao passo 2.3.2.1.b
 
 ### 2.3.3 Regras de negócio
 
 | Nome do campo | Formato| Obrigatoriedade | 
 | :--: | :------: | :-----: | 
-||||
+| Texto | Texto com no máximo 240 caracteres | Sim |
 
 ### 2.3.4 Condições prévias
 
+* O usuário deve estar logado no sistema
+* Pelo menos uma publicação deve existir
+
 ### 2.3.5 Condições posterior
 
-*
+* O comentário é criado 
 
 ### 2.4 Manter publicação
 #### 2.4.1 Breve descrição
 
-  a. 
+Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
 
-  b. 
+### 2.4.2 Fluxo de eventos
+##### 2.4.2.1 Fluxo principal
 
-  c. 
+  a. O usuário clica em “criar publicação”
 
-  d. 
+  b. O usuário insere as informações relativas à publicação
+
+  c. O usuário clica em “salvar” [FE01]
+
+  d. O caso de uso é encerrado
 
 ##### 2.4.2.2 Fluxo alternativos
-  1. 
+  
+1. [FA01] Editar publicação
 
-    a. 
+    a. O usuário clica em “Editar publicação”
 
-    b. 
+    b. O usuário insere as informações necessárias
 
-    c. 
+    c. O usuário clica em “Salvar” [FE01]
 
-    d. 
+    d. O caso de uso é encerrado
 
-  2. [FA02] 
+  2. [FA02] Visualizar publicação
 
-    a. 
+    a. O usuário clica na publicação desejada
 
-    b. 
+    b. O usuário visualiza a publicação
  
-    c.  
+    c. O caso de uso é encerrado
 
-  3. [FA03] 
+  3. [FA03] Excluir publicação
 
-    a. 
+    a. O usuário clica em “Excluir publicação”
 
-    b. 
+    b. O sistema pergunta se o usuário deseja realmente excluir a publicação
 
-    c. 
+    c. A publicação é deletada
  
-    d. 
+    d. O caso de uso é encerrado
 
 ##### 2.4.2.3 Fluxo de exceção
 
-  1. [FA01]
+  1. O usuário insere informações inválidas no formulário de cadastro
 
-    a.
+    a. O sistema retorna uma mensagem de erro
 
-    b.
+    b. O sistema retorna o usuário ao passo 2.4.2.1.b
 
 ### 2.4.3 Regras de negócio
 
 | Nome do campo | Formato| Obrigatoriedade | 
 | :--: | :------: | :-----: | 
-||||
-||||
+| Texto | Texto com no máximo 240 caracteres | Sim |
+| Localização | Texto com no máximo 300 caracteres | Sim |
 
 ### 2.4.4 Condições prévias
 
+* O usuário deve estar logado
+
 ### 2.4.5 Condições posterior
 
-*
+* A publicação será criada
 
-### 2.5 Manter interesse em animal
+### 2.5 Marcar interesse em animal
 #### 2.5.1 Breve descrição
 
-  a. 
+Este caso de uso é responsável por demonstrar o interesse por parte do usuário em um animal específico.
 
-  b. 
+### 2.5.2 Fluxo de eventos
+##### 2.5.2.1 Fluxo principal
 
-  c. 
+  a. O usuário procura a  publicação com o animal desejado [FE01] 
 
-  d. 
+  b. O usuário clica em “tenho interesse” na publicação
+
+  c. O animal é colocado na lista de interesse do usuário
+
+  d. O caso de uso é encerrado
 
 ##### 2.5.2.2 Fluxo alternativos
-  1. 
 
-    a. 
-
-    b. 
-
-    c. 
-
-    d. 
-
-  2. [FA02] 
-
-    a. 
-
-    b. 
- 
-    c.  
-
-  3. [FA03] 
-
-    a. 
-
-    b. 
-
-    c. 
- 
-    d. 
+  Este caso de uso não possui fluxos alternativos.
 
 ##### 2.5.2.3 Fluxo de exceção
 
-  1. [FA01]
+  1. [FE01] Publicação não encontrada
 
-    a.
+    a. A pesquisa não retorna nenhuma publicação
 
-    b.
+    b. O usuário volta para a página anterior
 
 ### 2.5.3 Regras de negócio
 
+Este caso de uso não possui regras de negócio.
 
 ### 2.5.4 Condições prévias
 
+* Uma publicação deve existir
+* Um animal deve existir
+*O usuário deve estar logado no sistema
+
 ### 2.5.5 Condições posterior
 
-*
+* A publicação contendo o animal é portada para a lista de interesse do usuário
 
 ### 2.6 Marcar animal como adotado
 #### 2.6.1 Breve descrição
 
-  a. 
+Este caso de uso é responsável pela possibilidade de marcar um animal em uma publicação como já adotado.
 
-  b. 
+### 2.6.2 Fluxo de eventos
+##### 2.6.2.1 Fluxo principal
 
-  c. 
+  a. O usuário procura a  publicação com o animal a ser marcado [FE01]
 
-  d. 
+  b. O usuário marca o animal como adotado
+
+  c. O caso de uso é encerrado
 
 ##### 2.6.2.2 Fluxo alternativos
-  1. 
-
-    a. 
-
-    b. 
-
-    c. 
-
-    d. 
-
-  2. [FA02] 
-
-    a. 
-
-    b. 
- 
-    c.  
-
-  3. [FA03] 
-
-    a. 
-
-    b. 
-
-    c. 
- 
-    d. 
+  
+  Este caso de uso não possui fluxos alternativos.
 
 ##### 2.6.2.3 Fluxo de exceção
 
-  1. [FA01]
+  1. [FE01] Publicação não encontrada
 
-    a.
+    a. A pesquisa não retorna nenhuma publicação
 
-    b.
+    b. O usuário volta para a página anterior
 
 ### 2.6.3 Regras de negócio
 
+Este caso de uso não possui regras de negócio.
 
 ### 2.6.4 Condições prévias
 
+* O usuário deve estar logado no sistema
+* Uma publicação deve existir
+* Um animal deve existir
+
 ### 2.6.5 Condições posterior
 
-*
+* O publicação é portada para a lista de animais adotados
 
 ### 2.7 Pesquisar animal
 #### 2.7.1 Breve descrição
 
-  a. 
+Este caso de uso é destinado ao usuário que deseja pesquisar um animal específico.
 
-  b. 
+### 2.4 Manter publicação
+#### 2.4.1 Breve descrição
 
-  c. 
+  a. O usuário clica no campo de pesquisa
 
-  d. 
+  b. O usuário insere as informações da pesquisa
+
+  c. O usuário clica em “pesquisar” [FE01]
+
+  d. O caso de uso é encerrado
 
 ##### 2.7.2.2 Fluxo alternativos
-  1. 
-
-    a. 
-
-    b. 
-
-    c. 
-
-    d. 
-
-  2. [FA02] 
-
-    a. 
-
-    b. 
- 
-    c.  
-
-  3. [FA03] 
-
-    a. 
-
-    b. 
-
-    c. 
- 
-    d. 
+  Este caso de uso não possui fluxos alternativos. 
 
 ##### 2.7.2.3 Fluxo de exceção
 
-  1. [FA01]
+  1. [FE01] Pesquisa não retorna nenhum resultado
 
-    a.
+    a. A pesquisa não retorna nenhuma publicação
 
-    b.
+    b. O usuário volta para a página anterior
 
-### 2.7.3 Regras de negócio
+### 2.7.3 Condições prévias
 
-### 2.7.4 Condições prévias
+* O usuário deve estar logado no sistema
+* Um animal deve existir
 
-### 2.7.5 Condições posterior
+### 2.7.4 Condições posterior
 
-*
+* Caso a pesquisa retorne um resultado, o animal será exibido
 
 ### 2.8 Mandar mensagem à um usuário
 #### 2.8.1 Breve descrição
 
-  a. 
+Este caso de uso é destinado ao usuário que deseja mandar uma mensagem a outro usuário com o objetivo de coletar maiores informações sobre um animal que este tem interesse.
 
-  b. 
+### 2.6.2 Fluxo de eventos
+##### 2.6.2.1 Fluxo principal
 
-  c. 
+  a. O usuário clica no perfil do usuário que deseja mandar uma mensagem
 
-  d. 
+  b. O usuário clica em “Mandar mensagem”
+
+  c. O usuário digita a mensagem
+
+  d. O usuário clica em “Enviar”
+ 
+  e. O caso de uso é encerrado
 
 ##### 2.8.2.2 Fluxo alternativos
-  1. 
 
-    a. 
-
-    b. 
-
-    c. 
-
-    d. 
-
-  2. [FA02] 
-
-    a. 
-
-    b. 
- 
-    c.  
-
-  3. [FA03] 
-
-    a. 
-
-    b. 
-
-    c. 
- 
-    d. 
+  Este caso de uso não possui fluxos alternativos.
 
 ##### 2.8.2.3 Fluxo de exceção
 
-  1. [FA01]
-
-    a.
-
-    b.
+ Este caso de uso não possui fluxos de exceção.
 
 ### 2.8.3 Regras de negócio
 
 | Nome do campo | Formato| Obrigatoriedade | 
 | :--: | :------: | :-----: | 
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+| Texto | Texto com no máximo 240 caracteres | Sim |
 
 ### 2.8.4 Condições prévias
 
+* O usuário deve estar logado no sistema
+* O usuário no qual a mensagem será enviada deve existir
+
 ### 2.8.5 Condições posterior
 
-*
+* O destinatário irá receber a mensagem
 
 ### 2.9 Realizar login
 #### 2.9.1 Breve descrição
 
-  a. 
+Este caso de uso é destinado ao usuário que deseja entrar na aplicação e usufruir de suas funcionalidades.
 
-  b. 
+### 2.6.2 Fluxo de eventos
+##### 2.6.2.1 Fluxo principal
 
-  c. 
+  a. O usuário insere o endereço eletrônico da aplicação
 
-  d. 
+  b. O usuário clica em “Login” [FA01]
+
+  c. O usuário insere as informações relativas ao login
+
+  d. O usuário clica em “Entrar” [FE01]
+
+  e. O caso de uso é encerrado
 
 ##### 2.9.2.2 Fluxo alternativos
-  1. 
 
-    a. 
+  1. [FA01] O usuário não possui cadastro no sistema
 
-    b. 
+    a. O usuário clica em “Cadastrar”
 
-    c. 
-
-    d. 
-
-  2. [FA02] 
-
-    a. 
-
-    b. 
- 
-    c.  
-
-  3. [FA03] 
-
-    a. 
-
-    b. 
-
-    c. 
- 
-    d. 
+    b. O usuário é redirecionado para a página de cadastro
 
 ##### 2.9.2.3 Fluxo de exceção
 
-  1. [FA01]
+  1. [FE01] O usuário insere informações inválidas no formulário
 
-    a.
+    a. O sistema exibe uma mensagem de erro
 
-    b.
+    b. O sistema retorna o usuário ao passo 2.9.2.1.c
 
 ### 2.9.3 Regras de negócio
 
 | Nome do campo | Formato| Obrigatoriedade | 
 | :--: | :------: | :-----: | 
-||||
-||||
+| Email | Texto no formato “exemplo@dominio” | Sim |
+| Senha | Texto com no mínimo 8 caracteres ou digitos | Sim |
 
 ### 2.9.4 Condições prévias
 
+Este caso de uso não possui condições prévias.
+
 ### 2.9.5 Condições posterior
 
-*
+* O usuário entrará no sistema.
 
 ### 2.10 Denunciar usuário 
 #### 2.10.1 Breve descrição
 
-  a. 
+	 Este caso de uso é destinado ao usuário que deseja denunciar outro usuário da aplicação por motivos relacionados a maus tratos de animais.
 
-  b. 
+### 2.6.2 Fluxo de eventos
+##### 2.6.2.1 Fluxo principal
 
-  c. 
+  a. O usuário clica no perfil do usuário que deseja denunciar
 
-  d. 
+  b. O usuário clica em “Denunciar”
+
+  c. O caso de uso é encerrado
 
 ##### 2.10.2.2 Fluxo alternativos
-  1. 
 
-    a. 
-
-    b. 
-
-    c. 
-
-    d. 
-
-  2. [FA02] 
-
-    a. 
-
-    b. 
- 
-    c.  
-
-  3. [FA03] 
-
-    a. 
-
-    b. 
-
-    c. 
- 
-    d. 
+ Este caso de uso não possui fluxos alternativos.
 
 ##### 2.10.2.3 Fluxo de exceção
 
-  1. [FA01]
-
-    a.
-
-    b.
+ Este caso de uso não possui fluxos de exceção.
 
 ### 2.10.3 Regras de negócio
 
+Este caso de uso não possui regras de negócio.
 
 ### 2.10.4 Condições prévias
 
+* O usuário deve estar logado no sistema
+* O usuário a ser denunciado deve existir
 ### 2.10.5 Condições posterior
 
-*
+* O usuário será denunciado
