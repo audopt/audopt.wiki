@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :--: | :------: | :-----: | :-------: |
-| 25/08/2016 | 1.0 || Jéssica Cristina | 
+| 25/08/2016 | 1.0 |Introdução, Funcionalidade, Usabilidade, Confiabilidade,Desempenho,Suportabilidade e Restrições de Design | Jéssica Cristina | 
 
 ------------------------------------------------------------------------------------
 
