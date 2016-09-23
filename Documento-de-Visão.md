@@ -98,8 +98,8 @@ A aplicação será executada em navegadores e necessita de acesso à internet. 
 
 ### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
 
-| Necessidade | Prioridade | Solução Proposta | Solução Atual |
-| :---------: | :--------: | :--------------: | :-----------: |
+| Necessidade | Prioridade | Preocupações | Solução Proposta | Solução Atual |
+| :---------: | :--------: | :--------: | :--------------: | :-----------: |
 | Reduzir o transtorno causado por animais de rua em cidades | Média | Um maior número de atropelamentos destes animais, ocasionando uma alta no índice de acidentes nas estradas | Cadastro destes animais para que pessoas interessadas neles possam adotá-los. | Recolhimento e sacrificação destes animais |
 | Reduzir a possibilidade de transmissão de doenças por animais de rua | Alta | Aumento no número de doenças como raiva por ataques envolvendo animais de rua | Cadastro destes animais para que pessoas interessadas neles possam adotá-los. | Recolhimento e sacrificação destes animais |
 | Reduzir o número de animais abandonados | Alta | Aumento na probabilidade de transmissão de doenças e de acidentes nas estradas | Cadastro destes animais para que pessoas interessadas neles possam adotá-los. |  Lares tradicionais e provisórios de animais abandonados |
