@@ -166,7 +166,7 @@ Este caso de uso não possui condições prévias.
 
 * O animal será cadastrado no sistema
 
-### 2.3 Manter cometário
+### 2.3 Manter comentário
 #### 2.3.1 Breve descrição
 
 Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
