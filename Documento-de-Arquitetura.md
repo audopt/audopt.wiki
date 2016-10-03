@@ -40,8 +40,10 @@ O documento está estruturado nos seguintes tópicos:
 
 O MVC (Model-View-Controller) é um modelo arquitetural que consiste na divisão do sistema em três camadas principais:
 * _Model:_ Camada que contém as abstrações das entidades do mundo real, parte fundamental da Orientação a Objetos. Nessa camada, estão diversas validações que interagem com o banco de dados da aplicação.
-* _View:_ Camada que é responsável por fornecer o visual da aplicação.  É a camada com a qual o usuário fará sua interação. 
+* _View:_ Camada que é responsável por fornecer o visual da aplicação.  É a camada com a qual o usuário fará sua interação.
 * _Controller:_ Camada responsável por implementar as funções de negócio. Efetivamente, é onde a lógica do sistema estará embutida através de diversos métodos.
+
+![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/mvc.png)
 
 ## 3. Metas e Restrições de Arquitetura
 
@@ -75,7 +77,7 @@ Essa função permite que um usuário cadastre um animal, no qual este poderá e
 
 #### 4.2.3. Manter comentário
 
-Essa funcionalidade tem como o objetivo a criação, edição e exclusão de um comentário. O comentário poderá ser feito por qualquer membro que é cadastrado no software. 
+Essa funcionalidade tem como o objetivo a criação, edição e exclusão de um comentário. O comentário poderá ser feito por qualquer membro que é cadastrado no software.
 
 #### 4.2.4. Manter Publicação
 
@@ -91,7 +93,7 @@ Essa finalidade permite que o usuário marque uma publicação de um animal como
 
 #### 4.2.7. Pesquisar animal
 
-Esse caso de uso é destinado aos membros que desejam pesquisar uma animal, para ver a disponibilidade de um bicho para  adoção. 
+Esse caso de uso é destinado aos membros que desejam pesquisar uma animal, para ver a disponibilidade de um bicho para  adoção.
 
 #### 4.2.8. Mandar mensagem à um usuário
 
@@ -111,6 +113,8 @@ Essa é usada exclusivamente pelos usuários, no qual permite que seja banido ca
 
 O diagrama de pacotes a ser utilizado nesta aplicação está mostrado na figura abaixo:
 
+![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/diagrama-pacotes.png)
+
 ### 5.2. Pacotes de Design Significativos no Ponto de Vista da Arquitetura
 
 #### 5.2.1. View
@@ -120,8 +124,7 @@ Este pacote contém todos os arquivos relacionados à visualização do sistema,
 Este pacote tem como objetivo definir toda a abstração das classes do sistema. Este pacote também é responsável por realizar a comunicação entre o sistema e o banco de dados.
 
 #### 5.2.3. Controller
-Este pacote contém toda a lógica de operações entre a model e a view. Este pacote também é responsável por realizar 
+Este pacote contém toda a lógica de operações entre a model e a view. Este pacote também é responsável por realizar
 
 #### 5.2.4. Database
 Este pacote tem como objetivo mapear as modificações realizadas no banco de dados, como a criação de tabelas e atualização de atributos.
-
