@@ -2,7 +2,8 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :--: | :------: | :-----: | :-------: |
-| 23/08/2016 | 1.0 | Introdução e Especificação dos Casos de Uso | Jéssica Cristina | 
+| 23/08/2016 | 1.0 | Introdução e Especificação dos Casos de Uso | Jéssica Cristina |
+| 02/10/2016 | 2.0 | Caso de Uso "Ver denúncias de um usuário" | Vítor Barbosa
 
 ------------------------------------------------------------------------------------
 
@@ -88,8 +89,7 @@ O presente documento se encontra organizado, de forma em que primeiro se estabel
 
 Este caso de uso não possui condições prévias. 
 
-### 2.1.5 Condições posterior
-
+### 2.1.5 Condições posteriores
 * O usuário é cadastrado na aplicação.
 
 ### 2.2 Manter animal
@@ -162,7 +162,7 @@ Este caso de uso não possui condições prévias.
 
 * O usuário deve estar logado no sistema
 
-### 2.2.5 Condições posterior
+### 2.2.5 Condições posteriores
 
 * O animal será cadastrado no sistema
 
@@ -233,7 +233,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
 * O usuário deve estar logado no sistema
 * Pelo menos uma publicação deve existir
 
-### 2.3.5 Condições posterior
+### 2.3.5 Condições posteriores
 
 * O comentário é criado 
 
@@ -302,7 +302,7 @@ Este caso de uso é responsável pela criação e deleção de usuários na apli
 
 * O usuário deve estar logado
 
-### 2.4.5 Condições posterior
+### 2.4.5 Condições posteriores
 
 * A publicação será criada
 
@@ -344,7 +344,7 @@ Este caso de uso não possui regras de negócio.
 * Um animal deve existir
 *O usuário deve estar logado no sistema
 
-### 2.5.5 Condições posterior
+### 2.5.5 Condições posteriores
 
 * A publicação contendo o animal é portada para a lista de interesse do usuário
 
@@ -384,7 +384,7 @@ Este caso de uso não possui regras de negócio.
 * Uma publicação deve existir
 * Um animal deve existir
 
-### 2.6.5 Condições posterior
+### 2.6.5 Condições posteriores
 
 * O publicação é portada para a lista de animais adotados
 
@@ -420,7 +420,7 @@ Este caso de uso é destinado ao usuário que deseja pesquisar um animal especí
 * O usuário deve estar logado no sistema
 * Um animal deve existir
 
-### 2.7.4 Condições posterior
+### 2.7.4 Condições posteriores
 
 * Caso a pesquisa retorne um resultado, o animal será exibido
 
@@ -461,7 +461,7 @@ Este caso de uso é destinado ao usuário que deseja mandar uma mensagem a outro
 * O usuário deve estar logado no sistema
 * O usuário no qual a mensagem será enviada deve existir
 
-### 2.8.5 Condições posterior
+### 2.8.5 Condições posteriores
 
 * O destinatário irá receber a mensagem
 
@@ -510,7 +510,7 @@ Este caso de uso é destinado ao usuário que deseja entrar na aplicação e usu
 
 Este caso de uso não possui condições prévias.
 
-### 2.9.5 Condições posterior
+### 2.9.5 Condições posteriores
 
 * O usuário entrará no sistema.
 
@@ -544,6 +544,40 @@ Este caso de uso não possui regras de negócio.
 
 * O usuário deve estar logado no sistema
 * O usuário a ser denunciado deve existir
-### 2.10.5 Condições posterior
+### 2.10.5 Condições posteriores
 
 * O usuário será denunciado
+
+### 2.11 Ver denúncias de um usuário 
+#### 2.11.1 Breve descrição
+
+	 Este caso de uso é destinado ao administrador que deseja ver todas as denúncias que um determinado usuário do sistema contém.
+
+### 2.11.2 Fluxo de eventos
+#### 2.11.2.1 Fluxo principal
+
+  a. O administrador entra no perfil de um usuário
+
+  b. O administrador seleciona a opção "Denúncias"
+
+  c. O administrador consegue visualizar todas as denúncias do usuário selecionado
+
+  d. O caso de uso é encerrado
+
+#### 2.11.2.2 Fluxo alternativos
+
+ Este caso de uso não possui fluxos alternativos.
+
+#### 2.11.2.3 Fluxo de exceção
+
+ Este caso de uso não possui fluxos de exceção.
+
+### 2.11.3 Regras de negócio
+
+Este caso de uso não possui regras de negócio.
+
+### 2.11.4 Condições prévias
+
+* O usuário deve estar logado no sistema
+* O usuário que se deseja ver as denúncias deve existir
+* O usuário que deseja ver as denúncias de outro usuário deve ter permissão de administrador
