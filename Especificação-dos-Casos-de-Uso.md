@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :--: | :------: | :-----: | :-------: |
 | 23/08/2016 | 1.0 | Introdução e Especificação dos Casos de Uso | Jéssica Cristina |
-| 02/10/2016 | 2.0 | Caso de Uso "Ver denúncias de um usuário" | Vítor Barbosa
+| 02/10/2016 | 2.0 | Caso de Uso "Ver denúncias de um usuário" | Vítor Barbosa |
+| 03/10/2016 | 3.0 | Caso de Uso "Banir usuário" | Vítor Barbosa |
 
 ------------------------------------------------------------------------------------
 
@@ -551,7 +552,7 @@ Este caso de uso não possui regras de negócio.
 ### 2.11 Ver denúncias de um usuário 
 #### 2.11.1 Breve descrição
 
-	 Este caso de uso é destinado ao administrador que deseja ver todas as denúncias que um determinado usuário do sistema contém.
+Este caso de uso é destinado ao administrador que deseja ver todas as denúncias que um determinado usuário do sistema contém.
 
 ### 2.11.2 Fluxo de eventos
 #### 2.11.2.1 Fluxo principal
@@ -581,3 +582,41 @@ Este caso de uso não possui regras de negócio.
 * O usuário deve estar logado no sistema
 * O usuário que se deseja ver as denúncias deve existir
 * O usuário que deseja ver as denúncias de outro usuário deve ter permissão de administrador
+
+
+
+### 2.12 Banir usuário 
+#### 2.12.1 Breve descrição
+
+Este caso de uso é destinado ao administrador que deseja banir um usuário do sistema com o objetivo de deixar o ambiente da aplicação saudável a todos os usuários.
+
+### 2.12.2 Fluxo de eventos
+#### 2.12.2.1 Fluxo principal
+
+  a. O administrador entra no perfil de um usuário
+
+  b. O administrador seleciona a opção "Banir este usuário"
+
+  c. O sistema mostra uma mensagem de confirmação do banimento
+
+  d. O usuário é banido do sistema
+
+  e. O caso de uso é encerrado
+
+#### 2.12.2.2 Fluxo alternativos
+
+ Este caso de uso não possui fluxos alternativos.
+
+#### 2.12.2.3 Fluxo de exceção
+
+ Este caso de uso não possui fluxos de exceção.
+
+### 2.12.3 Regras de negócio
+
+Este caso de uso não possui regras de negócio.
+
+### 2.12.4 Condições prévias
+
+* O usuário deve estar logado no sistema
+* O usuário que será banido deve existir
+* O usuário que deseja banir outro usuário deve ter permissão de administrador
