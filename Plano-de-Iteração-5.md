@@ -21,4 +21,4 @@ Nesta iteração os seguintes casos de uso serão implementados:
 * **Banir Usuário:** Este caso de uso é destinado ao administrador que deseja banir um usuário do sistema com o objetivo de deixar o ambiente da aplicação saudável a todos os usuários.
 
 # 4. Critério de Avaliação
-Serão realizados testes unitários criados a partir dos Casos de Teste. Será verificada a cobertura de teste, que deve estar com no mínimo 60%. Também serão realizados testes funcionais pelo cliente para validação do incremento.
+Como critério de avaliação desta iteração, deve-se avaliar o software utilizando o mesmo no browser e verificar o funcionamento correto das funcionalidades previstas acima.

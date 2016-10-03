@@ -5,10 +5,14 @@
 |----|----|----|----|
 |Victor Matias Navarro|03/10/16|1.0|Versão Inicial|
 
-# 1. Plano
+# 1. Introdução
+## 1.1 Finalidade
+Este documento tem como finalidade definir os principais aspectos considerados no plano de iteração.
+
+# 2. Plano
 ![Iteração 4](https://github.com/audopt/audopt/wiki/images/Plano4.png)
 
-# 2. Casos de Uso
+# 3. Casos de Uso
 Nesta iteração serão feitas as seguintes atividades:
 
 * __Refinar documentos__
@@ -21,6 +25,6 @@ Nesta iteração serão feitas as seguintes atividades:
   * Desenvolver UC "Marcar interesse em animal"
   * Desenvolver UC "Ver denúncias de um animal"
 
-# 3. Critério de Avaliação
+# 4. Critério de Avaliação
 
 Como critério de avaliação desta iteração, deve-se avaliar o _software_ utilizando o mesmo no _browser_ e verificar o funcionamento correto das funcionalidades previstas acima.
