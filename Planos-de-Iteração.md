@@ -1,11 +1,24 @@
 # Planos de Iteração
 
+## Introdução
+
  Os planos de iteração se encontram abaixo. Todos seguirão a seguinte estrutura de tópico, com o seguinte conteúdo:
 
 * Plano: Descreve as tarefas que serão feitas na iteração.
-* Recursos: Os recursos necessários para comprimento das tarefas.
 * Casos de Uso: Casos de uso que serão implementados na iteração.
 * Critério de Avaliação: Os critério que serão avaliados no final da iteração.
+
+## Recursos Humanos
+
+Os recursos humanos do projeto consistem em uma equipe de quatro integrantes:
+* Jéssica Cristina de Oliveira
+* João Paulo Busche da Cruz
+* Victor Matias Navarro
+* Vítor Barbosa de Araujo
+
+## Recursos Físicos
+
+Os recursos físicos do projeto consiste nos computadores pessoais de cada membro da equipe.
 
 ---------------------------------------------------------------------------------------------------
 
