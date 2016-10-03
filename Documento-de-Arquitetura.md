@@ -107,6 +107,14 @@ Tem como objetivo permitir que  uma pessoa cadastrada possa se logar e ter acess
 
 Essa é usada exclusivamente pelos usuários, no qual permite que seja banido caso tenha infligido a ética do sistema ou ferido a imagem de algum outro usuário.
 
+#### 4.2.11. Ver denúncias de um usuário
+
+Este caso de uso é destinado ao administrador que deseja ver todas as denúncias que um determinado usuário do sistema contém.
+
+#### 4.2.12 Banir usuário
+
+Este caso de uso é destinado ao administrador que deseja banir um usuário do sistema com o objetivo de deixar o ambiente da aplicação saudável a todos os usuários.
+
 ## 5. Visão Lógica
 
 ### 5.1. Visão Geral
@@ -124,7 +132,7 @@ Este pacote contém todos os arquivos relacionados à visualização do sistema,
 Este pacote tem como objetivo definir toda a abstração das classes do sistema. Este pacote também é responsável por realizar a comunicação entre o sistema e o banco de dados.
 
 #### 5.2.3. Controller
-Este pacote contém toda a lógica de operações entre a model e a view. Este pacote também é responsável por realizar
+Este pacote contém toda a lógica de operações entre a _model_ e a _view_. Este pacote também é responsável por realizar
 
 #### 5.2.4. Database
 Este pacote tem como objetivo mapear as modificações realizadas no banco de dados, como a criação de tabelas e atualização de atributos.
