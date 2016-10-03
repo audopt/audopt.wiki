@@ -8,8 +8,8 @@
 
 ------------------------------------------------------------------------------------
 
-* [1. Introdução](#1-introdução)
-* [2. Especificação dos Casos de Uso](#2-especificação dos casos de uso)
+* [1. Introdução](#1-introdu%C3%A7%C3%A3o)
+* [2. Especificação dos Casos de Uso](#2-especifica%C3%A7%C3%A3o-dos-casos-de-uso)
 
 ------------------------------------------------------------------------------------
 
@@ -518,7 +518,7 @@ Este caso de uso não possui condições prévias.
 ### 2.10 Denunciar usuário 
 #### 2.10.1 Breve descrição
 
-	 Este caso de uso é destinado ao usuário que deseja denunciar outro usuário da aplicação por motivos relacionados a maus tratos de animais.
+Este caso de uso é destinado ao usuário que deseja denunciar outro usuário da aplicação por motivos relacionados a maus tratos de animais.
 
 ### 2.10.2 Fluxo de eventos
 #### 2.10.2.1 Fluxo principal
