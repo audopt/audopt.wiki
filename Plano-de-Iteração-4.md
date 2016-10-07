@@ -23,7 +23,7 @@ Nesta iteração serão feitas as seguintes atividades:
 * __Implementação__
 
   * Desenvolver UC "Marcar interesse em animal"
-  * Desenvolver UC "Ver denúncias de um animal"
+  * Desenvolver UC "Ver denúncias de um usuário"
 
 # 4. Critério de Avaliação
 
