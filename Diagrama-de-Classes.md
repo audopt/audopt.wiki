@@ -1,5 +1,9 @@
 # Diagrama de Classes
 
-## Versão 1.0
+## __Versões Antigas__
 
-![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/diagrama-classes.png)
+* [Versão 1.0](https://raw.githubusercontent.com/wiki/audopt/audopt/images/diagrama-classes.png)
+
+## Versão Atual
+
+![Versão 2.0](https://raw.githubusercontent.com/wiki/audopt/audopt/images/diagrama-classes-v2.png)
