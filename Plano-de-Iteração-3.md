@@ -16,9 +16,9 @@ Este documento tem como finalidade definir os principais aspectos considerados n
 # 3. Casos de Uso
 Nesta iteração os seguintes casos de uso serão implementados:
 * **Manter Usuário:** Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
-* **Manter Animal:** Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
-* **Manter Comentário:** Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
-* **Manter Publicação:** Este caso de uso é responsável pela criação e deleção de usuários na aplicação, assim como a possibilidade de edição e visualização destes usuários.
+* **Manter Animal:** Este caso de uso é responsável pela criação e deleção de animais na aplicação, assim como a possibilidade de edição e visualização destes animais.
+* **Manter Comentário:** Este caso de uso é responsável pela criação e deleção de comentários na aplicação, assim como a possibilidade de edição e visualização destes comentários.
+* **Manter Publicação:** Este caso de uso é responsável pela criação e deleção de publicações na aplicação, assim como a possibilidade de edição e visualização destas publicações.
 
 # 4. Critério de Avaliação
 Como critério de avaliação desta iteração, deve-se avaliar o software utilizando o mesmo no browser e verificar o funcionamento correto das funcionalidades previstas acima.
