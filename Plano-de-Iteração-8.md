@@ -10,7 +10,7 @@ Este documento tem como finalidade definir os principais aspectos considerados n
 
 # 2. Plano
 
-![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/plano-iter-8.png)
+![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/Plano8.png)
 
 # 3. Casos de Uso
 Nesta iteração os seguintes casos de uso serão implementados:
