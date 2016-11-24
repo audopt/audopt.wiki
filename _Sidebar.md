@@ -11,4 +11,5 @@
 * [Glossário](https://github.com/audopt/audopt/wiki/Gloss%C3%A1rio)
 * [Modelo de Domínio](https://github.com/audopt/audopt/wiki/Modelo-de-Dom%C3%ADnio)
 * [Planos de Iteração](https://github.com/audopt/audopt/wiki/Planos-de-Itera%C3%A7%C3%A3o)
+* [Padrões GRASP](https://github.com/audopt/audopt/wiki/Padr%C3%B5es-GRASP)
 * [Padrões GoF](https://github.com/audopt/audopt/wiki/Padr%C3%B5es-GoF)
