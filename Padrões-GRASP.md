@@ -1,2 +1,42 @@
 * [1. Introdução](#1-introdução)
 * [2. Padrões GRASP](#2-padrões grasp)
+
+------------------------------------------------------------------------------------
+
+## 1. Introdução
+
+Os padrões GRASP são de suma importância para a estruturação do sistema que está sendo desenvolvido. Tais padrões buscam fornecer diretrizes para a construção de uma aplicação bem estruturada e que possa se adaptar facilmente diante de necessidades de mudanças.  As consequências que os padrões proporciona é um código mais organizado, de fácil manutenção e principalmente, a compreensão do código por diferentes desenvolvedores.
+	Pensando nesses pontos positivos, foram usado alguns padrões, que melhor se encaixava no sistema Audopt, para que se possa adaptar às necessidades do software.
+
+## 2. Padrões GRASP
+
+### 2.1 Creator
+
+O padrão creator tem como função permitir que uma classe tenha a responsabilidade de criar instâncias de outras classes. Esse padrão se aplica a procedimento a seguir:
+
+Suponha que existam duas classes A e B, no qual uma classe será responsável por criar instância da outra , para que isso ocorra, alguma das seguintes condições tem que acontecer:
+
+* B agrega objetos da classe A;
+
+* B contém objetos da classe A;
+
+* B registra instância da classe A;
+
+* B usa muitos objetos da classe A;
+
+* B possui os dados usados para inicializar A.
+
+Percebendo as necessidades do sistema, foi aplicado o padrão creator, para que se pudesse solucionar tais necessidades. Segue abaixo como foi utilizado no sistema Audopt:
+
+### 2.2 Expert
+
+O padrão Expert tem como função resolver problemas de atribuições de responsabilidade, tais responsabilidade são obrigações de um tipo ou de uma classe, essa atribuições podem ser algo como fazer algo a si mesmo, ou iniciar ações em outros projetos, controlar ou coordenar atividades em outros objetos, entre outros. Assim, o padrão Expert  possui informações para executar tais tarefas para o melhoramento do código.  Abaixo vê-se com foi aplicado no  nosso projeto:
+
+### 2.3 Invenção Pura
+
+O padrão inversão pura é considerado como uma parte da camada de serviços de altos níveis principalmente em OO. A inversão pura são objetos centrados na funcionalidades que serão e foram implementadas, assim são criados objetos mais genéricos e reutilizáveis, nas classes que são inventadas, permitindo que haja um melhoramento no acoplamento e na coesão do código. Segue como foi aplicado na aplicação:
+
+### 2.4 High Cohesion
+
+Esse padrão tem como utilidade em facilitar a compreensão do projeto, no qual simplifica as atividades de manutenção e favorecendo indiretamente o baixo acoplamento, no qual permite uma facilidade na reutilização do programa.	
+Assim, pensando em como manter a complexidade sob controle, facilitar a reutilização do programa e também como não afetar as classes frágeis com tantas modificações, foi utilizado esse padrão para melhorar ainda mais os sistema desenvolvido. Abaixo segue o como foi utilizado o padrão High Cohesion  no software:
