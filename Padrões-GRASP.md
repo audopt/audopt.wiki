@@ -1,3 +1,12 @@
+# Tabela de Versões
+
+|Ator|Data|Versão|Alteração|
+|----|----|----|----|
+| Jéssica Cristina | 24/11/2016 | 1.0 | Criação do documento e definição dos padrões |
+| Jéssica Cristina| 24/11/2016 | 2.0 | Adição de imagens dos códigos dos padrões |
+
+------------------------------------------------------------------------------------
+
 * [1. Introdução](#1-introdução)
 * [2. Padrões GRASP](#2-padrões grasp)
 
