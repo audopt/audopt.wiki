@@ -36,4 +36,6 @@ Os recursos físicos do projeto consiste nos computadores pessoais de cada membr
 
 [Plano de Iteração 7](https://github.com/audopt/audopt/wiki/Plano-de-Itera%C3%A7%C3%A3o-7)
 
-[__Plano de Iteração 8__](https://github.com/audopt/audopt/wiki/Plano-de-Itera%C3%A7%C3%A3o-8)
+[Plano de Iteração 8](https://github.com/audopt/audopt/wiki/Plano-de-Itera%C3%A7%C3%A3o-8)
+
+[__Plano de Iteração 9__](https://github.com/audopt/audopt/wiki/Plano-de-Itera%C3%A7%C3%A3o-9)
