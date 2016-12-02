@@ -7,4 +7,4 @@
 
 ## Versão Atual
 
-![](https://raw.githubusercontent.com/wiki/audopt/audopt/images/new-class-diagram.png)
+![](http://github.com/audopt/audopt/wiki/images/new-class-diagram.png)
