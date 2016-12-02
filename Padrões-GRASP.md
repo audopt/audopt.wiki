@@ -4,6 +4,7 @@
 |----|----|----|----|
 | Jéssica Cristina | 24/11/2016 | 1.0 | Criação do documento e definição dos padrões |
 | Jéssica Cristina| 24/11/2016 | 2.0 | Adição de imagens dos códigos dos padrões |
+| Vítor Barbosa | 01/12/2016 | 3.0 | Adição do Polimorfismo |
 
 ------------------------------------------------------------------------------------
 
@@ -57,3 +58,9 @@ Esse padrão tem como utilidade em facilitar a compreensão do projeto, no qual 
 Assim, pensando em como manter a complexidade sob controle, facilitar a reutilização do programa e também como não afetar as classes frágeis com tantas modificações, foi utilizado esse padrão para melhorar ainda mais os sistema desenvolvido. Abaixo segue o como foi utilizado o padrão High Cohesion  no software:
 
 ![High Cohesion](https://raw.githubusercontent.com/wiki/audopt/audopt/High%20Cohesion.jpg)
+
+### 2.5. Polimorfismo
+
+Com a aplicação dos [padrões GoF](https://github.com/audopt/audopt/wiki/Padr%C3%B5es-GoF) no projeto, outros padrões GRASP puderam ser evidenciados, como o polimorfismo. Este padrão é aplicado no padrão comportamental Template Method, onde a classe abstrata SortTemplate define a estrutura do método de ordenação das publicações da aplicação e fica a cargo das classes filhas implementar os passos contidos neste algoritmo de ordenação, como mostra a imagem abaixo:
+
+![tm](https://github.com/audopt/audopt/wiki/images/template-method.png)
